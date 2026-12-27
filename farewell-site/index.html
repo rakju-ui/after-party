@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Class XII After Party</title>
+<meta name="claude:search" content="One-page invitation for a Class XII farewell after party. Scrolling spins a 3D ID card through red, blue, green and yellow house colours, over school photos with moving particles, with event details, rules and a payment QR code.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@1,500&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="bg" id="b1"></div><div class="bg" id="b2"></div><div class="shade"></div><canvas></canvas>
+<header><h1 aria-label="One Last Encore"><b aria-hidden="true"><span style="--i:0">O</span><span style="--i:1">N</span><span style="--i:2">E</span></b> <b aria-hidden="true"><span style="--i:3">L</span><span style="--i:4">A</span><span style="--i:5">S</span><span style="--i:6">T</span></b> <b aria-hidden="true"><span style="--i:7">E</span><span style="--i:8">N</span><span style="--i:9">C</span><span style="--i:10">O</span><span style="--i:11">R</span><span style="--i:12">E</span></b></h1><p class="batch">Class XII, batch of 2026-27</p></header>
+<div id="tour"><div class="stage"><div id="banner" aria-live="polite">Red house</div><div id="card">
+<div class="edge" style="transform:translateZ(-3px)"></div><div class="edge"></div><div class="edge" style="transform:translateZ(3px)"></div>
+<div class="f"><b style="color:#fff">Class XII</b><div class="av"></div><b class="hn">Red house</b><i>The After Party</i><p>Admit one</p></div>
+<div class="f back"><i>Goodbye school, hello freedom!</i><p style="margin-top:20px">Class of 2027</p></div></div></div></div>
+<section class="p"><h2>THE ARRANGEMENTS</h2><h3>Venue</h3><iframe class="map" title="Map of Vikramaditya Hotel and Resort" src="https://maps.google.com/maps?q=25.145473,82.540013&amp;z=17&amp;output=embed" loading="lazy"></iframe><p style="font-size:1.4rem;font-weight:800;margin-top:12px">Vikramaditya Hotel and Resort</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=25.145473,82.540013" target="_blank" rel="noopener">Open Vikramaditya Hotel and Resort in Google Maps</a><dl><div><dt>Date</dt><dd>30 January 2027</dd></div><div><dt>Time</dt><dd>3:00 PM</dd></div></dl>
+<p>DJ night, dance, dinner, games, music and unforgettable memories.<br>Organised by Class 12 students.</p></section>
+<section class="p"><h2>Event rules</h2><ul><li>This pass is valid for one person only.</li><li>No entry without a valid pass.</li><li>Maintain discipline and respect everyone.</li><li>Drugs, alcohol and any kind of illegal activity are strictly prohibited.</li><li>Follow the organisers’ instructions.</li></ul></section>
+<section class="p" id="pay"><h2>Get your pass</h2>
+<button class="btn" id="login">Sign in with Google</button><p id="msg" role="status"></p>
+<div id="member" hidden><img src="images/qr.png" alt="PhonePe payment QR code for Shashank Shukla">
+<p>Scan with PhonePe and check that the name shows <strong>Shashank Shukla</strong> before paying. Then enter your details.</p>
+<div id="form"><input id="name" placeholder="Your full name" maxlength="60" aria-label="Full name">
+<input id="utr" inputmode="numeric" maxlength="12" placeholder="12-digit UTR from PhonePe" aria-label="UTR number">
+<button class="btn" id="send">Send for approval</button></div>
+<div id="list"></div><button class="btn" id="logout">Sign out</button></div></section>
+<section class="p" id="crowd"><h2>WHO’S COMING</h2><div id="orb"></div><p id="orbnote">Sign in above to see who’s coming.</p></section><footer style="text-align:center;padding:28px 16px 40px;font:600 1rem Cinzel,serif;color:var(--gold);letter-spacing:.05em">MoggerMONKEY's Creation</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="app.js"></script>
+<script src="auth.js"></script></body></html>
