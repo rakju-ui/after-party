@@ -12,3 +12,4 @@ Upload this folder to Netlify (drag and drop), Vercel or GitHub Pages. Copy the 
 
 ## 3. Add organisers (Supabase SQL Editor)
 insert into public.organisers (email) values ('organiser@gmail.com');
+# SITE LINK FOR NOW : rakju-ui.github.io/after-party/
